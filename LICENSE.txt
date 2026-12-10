@@ -1,0 +1,10 @@
+HelpfulAI („Szívesen segítek!”)
+Copyright (c) 2026 Tóth Gábor. Minden jog fenntartva. All rights reserved.
+
+Ez a játék ingyenesen játszható, de a forráskódja, a szövegei, a grafikái, a minijátékai és a játékmenete szerzői jogi
+védelem alatt állnak. A szerző írásos engedélye nélkül tilos a játékot vagy bármely részét másolni, átdolgozni,
+újra kiadni, más termékbe beépíteni, vagy gépi tanuló rendszer tanítására felhasználni.
+
+This game is free to play, but its source code, texts, graphics, minigames and gameplay are protected by copyright.
+Without the author's written permission you may not copy, adapt, republish or include the game or any part of it in
+another product, or use it to train machine learning systems.
